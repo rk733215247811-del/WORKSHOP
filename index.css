@@ -1,0 +1,60 @@
+.navbaar{
+ position: fixed;   
+padding: 10px;
+width:100% ;
+background-color: #1b2737;
+display: flex;
+align-items: center;
+justify-content: space-around;
+}
+a{
+    color: white;
+}
+p{
+    color: white;
+}
+.one{
+    margin-right: 20px;
+
+}
+.two{
+    display: flex;
+    gap: 35px;
+}
+.hero{
+    width: 100%;
+    height: 100vh;
+    background-color: #172031;
+    display: flex;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.text{
+    width: 50%;
+    height: 100%;
+    color: white;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: red; */
+}
+.image{
+    width: 50%;
+    /* background-color: greenyellow; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    color: white;
+    font-size: 75px;
+    padding-bottom: 90px;
+}
+.rkimg{
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+}
